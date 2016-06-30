@@ -4,6 +4,7 @@ Welcome to the Laboratory wiki!
 
 ## Progress
 * 2016-06-28 フォールトセキュア高位合成の初期演算器配置プログラムまでの確認（[詳細](https://github.com/KazushiKawamura/laboratory/wiki/Fault-Secure-HLS#2016-06-28)）
+* 2016-06-30 通常の高位合成プログラムの見直し，計算機実験（[詳細](https://github.com/KazushiKawamura/laboratory/wiki/Fault-Secure-HLS#2016-06-30)）
 
 ## References
 

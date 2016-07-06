@@ -15,9 +15,9 @@
 
 |アプリケーション|島数|島サイズ|クロック周期制約|演算器制約|
 |---|---|---|---|---|
-|dct|4×3|90um×90um|3.0ns|ADDx4,MULx4|
-|ewf3|3×3|90um×90um (violation)|3.0ns|ADDx4,MULx2|
-|fir|4×3|90um×90um (violation)|3.0ns|ADDx4,MULx4,MEMx1|
+|dct|4×3|90um×90um (satisfied)|3.0ns|ADDx4,MULx4|
+|ewf3|3×3|90um×90um (violated)|3.0ns|ADDx4,MULx2|
+|fir|4×3|90um×90um (violated)|3.0ns|ADDx4,MULx4,MEMx1|
 
 ## 2016-06-30
 ### やったこと

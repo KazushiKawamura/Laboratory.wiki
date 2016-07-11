@@ -1,5 +1,5 @@
 ## 2016-07-11
-### 概算二乗器(Approximate Squarer)
+### 概算二乗器（Approximate Squarer）
 * 乗算器の概算化ではなく，二乗器を概算化してみたらどうだろう？
 * 簡易実験
  - 16bit multiplier/16bit squarer
@@ -13,4 +13,4 @@
 
 * 乗算器と比較すると二乗器はかなり小さい
 
-* 文献調査：http://ac.els-cdn.com/S0026269214000068/1-s2.0-S0026269214000068-main.pdf?_tid=a012bbd6-4718-11e6-bbd4-00000aacb35e&acdnat=1468208357_e270a42910c43f5c362438d342f7db05（2014年，多分一番新しい）
+* 文献調査：（2014年，多分一番新しい）http://ac.els-cdn.com/S0026269214000068/1-s2.0-S0026269214000068-main.pdf?_tid=a012bbd6-4718-11e6-bbd4-00000aacb35e&acdnat=1468208357_e270a42910c43f5c362438d342f7db05
